@@ -1,0 +1,5 @@
+    set @i:=0;
+    UPDATE temporaryleads SET id=(@i:=@i+1)
+    ORDER by id;
+
+    ALTER TABLE temporaryleads AUTO_INCREMENT = 11;
